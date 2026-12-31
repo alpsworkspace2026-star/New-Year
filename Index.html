@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>പുതുവത്സരാശംസ പോസ്റ്റർ - എ.എൽ.പി.എസ്. മുണ്ടക്കുന്ന്</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<style>
+* { box-sizing: border-box; }
+body {
+margin: 0;
+font-family: "Anek Malayalam", system-ui, sans-serif;
+background: #0b1330;
+color: #f8fafc;
+padding: 20px;
+}
+.wrap {
+max-width: 1060px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: 360px 1fr;
+gap: 22px;
+align-items: start;
+}
+@media (max-width: 860px) {
+.wrap { grid-template-columns: 1fr; }
+}
+.panel, .preview-box {
+background: #131d46;
+border: 1px solid rgba(255,255,255,0.14);
+border-radius: 14px;
+padding: 18px;
+}
+h1 {
+font-size: 18px;
+margin: 0 0 14px;
+color: #fde047;
+}
+label {
+display: block;
+font-size: 13px;
+margin: 10px 0 5px;
+color: #cbd5e1;
+}
+input[type="text"], textarea, input[type="file"] {
+width: 100%;
+padding: 9px 11px;
+border-radius: 8px;
+border: 1px solid rgba(255,255,255,0.2);
+background: #0a1026;
+color: #fff;
+font-family: inherit;
+font-size: 14px;
+}
+textarea { min-height: 115px; resize: vertical; }
+.btn {
+width: 100%;
+margin-top: 14px;
+padding: 11px 14px;
+border: none;
+border-radius: 9px;
+font-family: inherit;
+font-size: 15px;
+font-weight: 700;
+cursor: pointer;
+background: #22c55e;
+color: #052e16;
+}
+.btn.secondary {
+background: #38bdf8;
+color: #082f49;
+margin-top: 8px;
+}
+.note {
+margin-top: 10px;
+font-size: 12px;
+line-height: 1.5;
+color: #94a3b8;
+}
+.preview-box { text-align: center; }
+canvas {
+width: 100%;
+max-width: 540px;
+aspect-ratio: 1080 / 1620;
+height: auto;
+border-radius: 10px;
+box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+background: linear-gradient(180deg, #1c318e 0%, #0b143b 62%, #040611 100%);
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="panel">
+<h1>പുതുവത്സരാശംസ പോസ്റ്റർ</h1>
+
+<label for="studentName">പേര്</label>
+<input id="studentName" type="text" value="അനസ്" placeholder="കുട്ടിയുടെ പേര്" />
+
+<label for="studentClass">ക്ലാസ്സ്</label>
+<input id="studentClass" type="text" value="ക്ലാസ്സ് 4" placeholder="ഉദാ: ക്ലാസ്സ് 4" />
+
+<label for="greetingText">ആശംസാ സന്ദേശം</label>
+<textarea id="greetingText">2026-ലെ മനോഹരമായ ഓർമ്മകളോടൊപ്പം പുതുവത്സരത്തെ വരവേൽക്കുന്ന ഈ വേളയിൽ, എന്റെ പ്രിയ സഹപാഠികൾക്ക് സൗഹൃദവും പഠനവിജയവും നിറഞ്ഞ ഒരു പുതിയ വർഷം ആശംസിക്കുന്നു. നമ്മുടെ വളർച്ചയ്ക്കായി നിരന്തരം സ്നേഹവും ത്യാഗവും നൽകുന്ന പ്രിയ രക്ഷിതാക്കൾക്ക് ആയുരാരോഗ്യവും സമാധാനവും നിറഞ്ഞ ദിനങ്ങൾ നേരുന്നു. ശരിയായ പാതയിലൂടെ ഞങ്ങളെ നയിക്കുകയും അറിവിന്റെ വെളിച്ചം പകരുകയും ചെയ്യുന്ന ആദരണീയരായ അധ്യാപകർക്ക് കൃതജ്ഞതയും എല്ലാവിധ നന്മകളും ആശംസിക്കുന്നു. കഴിഞ്ഞ വർഷത്തെ അനുഭവങ്ങളിൽ നിന്ന് പാഠങ്ങൾ ഉൾക്കൊണ്ട്, പരസ്പരം സഹായിച്ചും സ്നേഹിച്ചും മുന്നേറാൻ നമുക്ക് സാധിക്കട്ടെ. നമ്മുടെ സ്കൂളിനും സമൂഹത്തിനും അഭിമാനമായി മാറുന്ന, പ്രതീക്ഷകളും സന്തോഷവും നിറഞ്ഞ ഒരു പുതുവത്സരം എല്ലാവർക്കും ഉണ്ടാകട്ടെ!</textarea>
+
+<label for="photoInput">ഫോട്ടോ അപ്‌ലോഡ് ചെയ്യുക</label>
+<input id="photoInput" type="file" accept="image/*" />
+
+<label for="templateInput">ടെംപ്ലേറ്റ് ഇമേജ് (CORS വന്നാൽ ഇവിടെ തിരഞ്ഞെടുക്കുക)</label>
+<input id="templateInput" type="file" accept="image/*" />
+
+<button class="btn" id="downloadBtn" type="button">PNG ആയി ഡൗൺലോഡ് ചെയ്യുക</button>
+<button class="btn secondary" id="resetBtn" type="button">ഡിഫോൾട്ട് സന്ദേശം</button>
+
+<div class="note">
+ഫോണ്ട്: <strong>Anek Malayalam</strong><br />
+ലിങ്ക്: <code>https://ibb.co/HpRX0JjG</code><br />
+സോഴ്സ്: IT WING, എ.എൽ.പി.എസ്. മുണ്ടക്കുന്ന്
+</div>
+</div>
+
+<div class="preview-box">
+<canvas id="posterCanvas" width="1080" height="1620"></canvas>
+</div>
+</div>
+
+<script>
+const IBB_PAGE_URL = "https://ibb.co/HpRX0JjG";
+const DEFAULT_GREETING = document.getElementById("greetingText").value;
+
+const canvas = document.getElementById("posterCanvas");
+const ctx = canvas.getContext("2d");
+
+const nameInput = document.getElementById("studentName");
+const classInput = document.getElementById("studentClass");
+const greetingInput = document.getElementById("greetingText");
+const photoInput = document.getElementById("photoInput");
+const templateInput = document.getElementById("templateInput");
+
+let userPhoto = null;
+let templateImg = null;
+
+function wrapText(context, text, x, y, maxWidth, lineHeight) {
+const paragraphs = text.split("\n");
+let currentY = y;
+for (const para of paragraphs) {
+const words = para.split(/\s+/).filter(Boolean);
+let line = "";
+for (let i = 0; i < words.length; i++) {
+const testLine = line ? line + " " + words[i] : words[i];
+if (context.measureText(testLine).width > maxWidth && line) {
+context.fillText(line, x, currentY);
+line = words[i];
+currentY += lineHeight;
+} else {
+line = testLine;
+}
+}
+if (line) {
+context.fillText(line, x, currentY);
+currentY += lineHeight;
+}
+}
+return currentY;
+}
+
+function drawFallbackBackground() {
+const grad = ctx.createLinearGradient(0, 0, 0, canvas.height);
+grad.addColorStop(0, "#1c318e");
+grad.addColorStop(0.62, "#0b143b");
+grad.addColorStop(1, "#040611");
+ctx.fillStyle = grad;
+ctx.fillRect(0, 0, canvas.width, canvas.height);
+}
+
+function drawPoster() {
+ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+if (templateImg) {
+const ratio = templateImg.naturalWidth / templateImg.naturalHeight;
+const targetRatio = canvas.width / canvas.height;
+if (Math.abs(ratio - targetRatio) > 0.02) {
+canvas.height = Math.round(canvas.width / ratio);
+}
+ctx.drawImage(templateImg, 0, 0, canvas.width, canvas.height);
+ctx.fillStyle = "#121f5e";
+ctx.fillRect(310, 520, 460, 555);
+} else {
+drawFallbackBackground();
+}
+
+ctx.fillStyle = "#ffffff";
+ctx.font = "600 28px 'Anek Malayalam', sans-serif";
+ctx.textAlign = "center";
+ctx.textBaseline = "top";
+wrapText(ctx, greetingInput.value.trim(), canvas.width / 2, 72, 940, 44);
+
+const boxX = 335, boxY = 535, boxW = 410, boxH = 525;
+ctx.save();
+ctx.fillStyle = "#0a1026";
+ctx.fillRect(boxX, boxY, boxW, boxH);
+ctx.lineWidth = 6;
+ctx.strokeStyle = "#ffffff";
+ctx.strokeRect(boxX, boxY, boxW, boxH);
+
+if (userPhoto) {
+const imgRatio = userPhoto.width / userPhoto.height;
+const boxRatio = boxW / boxH;
+let sx = 0, sy = 0, sw = userPhoto.width, sh = userPhoto.height;
+if (imgRatio > boxRatio) {
+sw = userPhoto.height * boxRatio;
+sx = (userPhoto.width - sw) / 2;
+} else {
+sh = userPhoto.width / boxRatio;
+sy = (userPhoto.height - sh) / 2;
+}
+ctx.drawImage(userPhoto, sx, sy, sw, sh, boxX, boxY, boxW, boxH);
+} else {
+ctx.fillStyle = "#8ab4f8";
+ctx.fillRect(boxX + 16, boxY + 16, boxW - 32, boxH - 32);
+ctx.fillStyle = "#ffffff";
+ctx.beginPath();
+ctx.arc(boxX + 295, boxY + 150, 34, 0, Math.PI * 2);
+ctx.fill();
+ctx.fillStyle = "#7cb342";
+ctx.beginPath();
+ctx.ellipse(boxX + boxW / 2, boxY + boxH - 70, 230, 125, -0.15, 0, Math.PI * 2);
+ctx.fill();
+}
+ctx.restore();
+
+const studentName = nameInput.value.trim();
+const studentClass = classInput.value.trim();
+const whoLine = [studentName, studentClass].filter(Boolean).join(" - ");
+
+ctx.textAlign = "left";
+ctx.fillStyle = "#ffffff";
+ctx.font = "700 34px 'Anek Malayalam', sans-serif";
+ctx.fillText(whoLine ? ${whoLine}യുടെ` : "ഏവർക്കും എന്റെ", 145, 1135);
+
+ctx.font = "800 88px 'Anek Malayalam', sans-serif";
+ctx.fillText("പുതുവത്സരാശംസകൾ", 142, 1185);
+
+ctx.textAlign = "center";
+ctx.fillStyle = "#f8fafc";
+ctx.font = "700 42px 'Anek Malayalam', sans-serif";
+ctx.fillText("IT WING", canvas.width / 2, 1425);
+
+ctx.font = "800 66px 'Anek Malayalam', sans-serif";
+ctx.fillText("എ.എൽ.പി.എസ്. മുണ്ടക്കുന്ന്", canvas.width / 2, 1485);
+}
+
+async function ensureAnekMalayalam() {
+const weights = [
+"600 28px 'Anek Malayalam'",
+"700 34px 'Anek Malayalam'",
+"800 88px 'Anek Malayalam'",
+"800 66px 'Anek Malayalam'"
+ ];
+await Promise.allSettled(weights.map(f => document.fonts.load(f)));
+await document.fonts.ready;
+}
+
+function tryLoadTemplateFromUrl() {
+const img = new Image();
+img.crossOrigin = "anonymous";
+img.onload = () => {
+templateImg = img;
+drawPoster();
+};
+img.onerror = () => {
+templateImg = null;
+drawPoster();
+};
+img.src = IBB_PAGE_URL;
+}
+
+[nameInput, classInput, greetingInput].forEach(el => {
+el.addEventListener("input", drawPoster);
+});
+
+photoInput.addEventListener("change", (e) => {
+const file = e.target.files?.[0];
+if (!file) return;
+const reader = new FileReader();
+reader.onload = () => {
+const img = new Image();
+img.onload = () => {
+userPhoto = img;
+drawPoster();
+};
+img.src = reader.result;
+};
+reader.readAsDataURL(file);
+});
+
+templateInput.addEventListener("change", (e) => {
+const file = e.target.files?.[0];
+if (!file) return;
+const reader = new FileReader();
+reader.onload = () => {
+const img = new Image();
+img.onload = () => {
+templateImg = img;
+drawPoster();
+};
+img.src = reader.result;
+};
+reader.readAsDataURL(file);
+});
+
+document.getElementById("resetBtn").addEventListener("click", () => {
+greetingInput.value = DEFAULT_GREETING;
+drawPoster();
+});
+
+document.getElementById("downloadBtn").addEventListener("click", () => {
+try {
+const link = document.createElement("a");
+const safeName = (nameInput.value.trim() || "poster").replace(/\s+/g, "_");
+link.download = new-year-poster-${safeName}.png`;
+link.href = canvas.toDataURL("image/png");
+link.click();
+} catch (err) {
+alert("CORS കാരണം നേരിട്ട് PNG ഡൗൺലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല. 'ടെംപ്ലേറ്റ് ഇമേജ്' വഴി ഫയൽ തിരഞ്ഞെടുത്ത് വീണ്ടും ശ്രമിക്കുക.");
+}
+});
+
+ensureAnekMalayalam().then(() => {
+drawPoster();
+tryLoadTemplateFromUrl();
+});
+</script>
+</body>
+</html>
